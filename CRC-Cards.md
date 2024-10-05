@@ -1,3 +1,19 @@
+Check User Stories for more ideas on classes to add
+
+# Users (Abstract Class)
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+|                  |                     |
+|                  |                     |
+|                  |                     |
+
+## UsersDB
+
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+|                  |                     |
+|                  |                     |
+|                  |                     |
 
 # Organizer
 
@@ -18,14 +34,6 @@
 |                  |                     |
 |                  |                     |
 
-
-## OrganizerDB
-
-| Responsibilities | Collaborators       |
-|------------------|---------------------|
-|                  |                     |
-|                  |                     |
-|                  |                     |
 
 ## Organizer
 
@@ -54,15 +62,6 @@
 |                  |                     |
 |                  |                     |
 
-
-## EntrantDB
-
-| Responsibilities | Collaborators       |
-|------------------|---------------------|
-|                  |                     |
-|                  |                     |
-|                  |                     |
-
 ## Entrant
 
 | Responsibilities | Collaborators       |
@@ -83,15 +82,6 @@
 
 
 ## AdministratorController
-
-| Responsibilities | Collaborators       |
-|------------------|---------------------|
-|                  |                     |
-|                  |                     |
-|                  |                     |
-
-
-## AdministratorDB
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
