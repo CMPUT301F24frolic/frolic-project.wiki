@@ -44,11 +44,11 @@
 ## Administrator User Stories
 | User Story ID | User Story Description | Story Points | Risk Level | Release by Midpoint (Yes/No) |
 |---------------|------------------------|--------------|------------|-----------------------------|
-| US 03.01.01   | As an administrator, I want to be able to remove events |              |            |                             |
-| US 03.02.01   | As an administrator, I want to be able to remove profiles |              |            |                             |
-| US 03.03.01   | As an administrator, I want to be able to remove images |              |            |                             |
-| US 03.03.02   | As an administrator, I want to be able to remove hashed QR code data |              |            |                             |
-| US 03.04.01   | As an administrator, I want to be able to browse events |              |            |                             |
-| US 03.05.01   | As an administrator, I want to be able to browse profiles |              |            |                             |
-| US 03.06.01   | As an administrator, I want to be able to browse images |              |            |                             |
-| US 03.07.01   | As an administrator I want to remove facilities that violate app policy |              |            |                             |
+| US 03.01.01   | As an administrator, I want to be able to remove events |   3           |    low        |       Yes                      |
+| US 03.02.01   | As an administrator, I want to be able to remove profiles |     3         |      low      |         Yes                    |
+| US 03.03.01   | As an administrator, I want to be able to remove images |     3         |       low     |        No                     |
+| US 03.03.02   | As an administrator, I want to be able to remove hashed QR code data |      5        |     medium       |      No      |
+| US 03.04.01   | As an administrator, I want to be able to browse events |  2            |     low       |        Yes                     |
+| US 03.05.01   | As an administrator, I want to be able to browse profiles |     2         |     low       |         Yes                    |
+| US 03.06.01   | As an administrator, I want to be able to browse images |     2         |      low      |         No                    |
+| US 03.07.01   | As an administrator I want to remove facilities that violate app policy |     3         |      medium      |       No            |
