@@ -37,9 +37,9 @@
 | US 02.06.03   | As an organizer I want to see a list of all the canceled entrants | 3            | low        | Yes                         |
 | US 02.06.04   | As an organizer I want to see a final list of entrants who enrolled for the event | 3             | low        | Yes                         |
 | US 02.06.05   | As an organizer I want to cancel entrants that declined signing up for the event | 3            | low        | Yes                         |
-| US 02.07.01   | As an organizer I want to send notifications to all entrants on the waiting list | 3            | low        | Yes                         |
-| US 02.07.02   | As an organizer I want to send notifications to all selected entrants | 3            | low        | Yes                         |
-| US 02.07.03   | As an organizer I want to send a notification to all canceled entrants | 3            | low        | Yes                         |
+| US 02.07.01   | As an organizer I want to send notifications to all entrants on the waiting list | 3            | low        | No                          |
+| US 02.07.02   | As an organizer I want to send notifications to all selected entrants | 3            | low        | No                          |
+| US 02.07.03   | As an organizer I want to send a notification to all canceled entrants | 3            | low        | No                          |
 
 ## Administrator User Stories
 | User Story ID | User Story Description | Story Points | Risk Level | Release by Midpoint (Yes/No) |
