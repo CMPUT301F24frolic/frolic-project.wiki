@@ -71,7 +71,7 @@ Check User Stories for more ideas on classes to add
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
 | View available events and register interest.                 | Event                    |
-| Join the waiting list for an event.                  | Notification system.                    |
+| Join the waiting list for an event.                  | Notification system                    |
 | Receive notifications for successful selection or rejecttion.                  | Lottery System                    |
 | View personal profile and events signed up for.                 | QR code                    |
 
