@@ -21,16 +21,16 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
-|                  |                     |
-|                  |                     |
+| Organizer creates new events sets details, uploads images and generates QR codes. (CreateEventActivity)                 |                     |
+| View and manage the waiting list and select participants by the lottery (EventMonitoringActivity).                  |                     |
+| Manage confirmed participants, and handle cancellations (AttendeeManagementActivity).                 |                     |
 
 
 ## OrganizerController
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
+|Handles event creation, lottery drawing, QR code generation, and attendee management.                  |                     |
 |                  |                     |
 |                  |                     |
 
@@ -39,8 +39,12 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
-|                  |                     |
+| Create and publish events with details (Time, location, capacity, and registration period).                  | Event                     |
+| Upload promotional images for events.                  | Entrant                     |
+| Generate QR codes for events.                  | Lottery System                    |
+| Monitor the waiting list.                 | QR code                    |
+| Draw lottery participants from waiting list.                 |                     |
+| Manage attendee list and handle cancellations.                 |                     |
 |                  |                     |
 
 # Entrant
@@ -49,16 +53,16 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
-|                  |                     |
-|                  |                     |
+| Shows the list of available events.                 |                     |
+| Displays entrant profile details and registered events.                 |                     |
+| View event details and join waitining list.                 |                     |
 
 
 ## EntrantController
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
+| Manages interaction between entrant events and notifications.                 |                     |
 |                  |                     |
 |                  |                     |
 
@@ -66,9 +70,10 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
-|                  |                     |
-|                  |                     |
+| View available events and register interest.                 | Event                    |
+| Join the waiting list for an event.                  | Notification system.                    |
+| Receive notifications for successful selection or rejecttion.                  | Lottery System                    |
+| View personal profile and events signed up for.                 | QR code                    |
 
 # Administrator
 
@@ -76,7 +81,7 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
+| Admin views system status, metrics and manages the roles.                 |                     |
 |                  |                     |
 |                  |                     |
 
@@ -85,7 +90,7 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
+| Manages system monitoring and user role assignments.                 |                     |
 |                  |                     |
 |                  |                     |
 
@@ -93,8 +98,10 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
-|                  |                     |
+| Controls system infrastructure ensuring there are no issues                 | Organizer                    |
+| Manage Firebase integration and data storage.                 | Entrant                    |
+| Assign roles and privileges for other actors (Entrant, Organizer).                 | Database (firebase)                    |
+| View system usage metrics.                 |                     |
 |                  |                     |
 
 # Event
@@ -112,7 +119,7 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
+| Handles event creation, updates, waiting list management, and participant selection.                 |                     |
 |                  |                     |
 |                  |                     |
 
@@ -121,7 +128,7 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
+| Store event details (name, location, capacity, registration period).                 |                     |
 |                  |                     |
 |                  |                     |
 
@@ -129,9 +136,10 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
-|                  |                     |
-|                  |                     |
+| Manage events waiting list.                | Entrant                    |
+| Provide a lottery mechanism for drawing the participants.                  | Organizer                    |
+| Handle event cancekkations and fill vacant spots.                 | QR code                    |
+| Generate QR codes for event promotion.                 | Lottery System                    |
 
 # QRCode
 
@@ -139,10 +147,18 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
+| Manages QR cide generation for events and scanning for entrants.                 |                     |
 |                  |                     |
 |                  |                     |
 
+
+## QRCodeActivity
+
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Allows entrants to scan QR code and access event details.                 |                     |
+|                  |                     |
+|                  |                     |
 
 ## QRCodeDB
 
@@ -156,7 +172,7 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
-|                  |                     |
-|                  |                     |
+| Generates QR cide for events.                 | Entrant                    |
+| Allow entrants to scan QR code to view event details and join the waiting lists.                 | Event                     |
+|                  |                      |
 
