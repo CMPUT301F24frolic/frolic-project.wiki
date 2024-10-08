@@ -3,17 +3,25 @@ Check User Stories for more ideas on classes to add
 # Users (Abstract Class)
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
-|                  |                     |
+| Keeps personal information about the user                 |                     |
+| Keeps a list of events the user is on the waiting list for (if any)                 |                     |
+| Keeps a list of events the user is organizing (if any)                 |                     |
 |                  |                     |
 
 ## UsersDB
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
-|                  |                     |
-|                  |                     |
+| Create a new user with a name, email, and optional phone number                 | UsersDBConnector                    |
+| Update a user with new personal information when needed                 | Users                    |
+| Read the information of a user in the Firebase Firestore database                 |                     |
+| Delete a user in the Firebase Firestore database                 |                     |
+
+## UsersDBConnector
+
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Connects to Firebase Firestore database                 | UsersDB                    |
 
 # Organizer
 
