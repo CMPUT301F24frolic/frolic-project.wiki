@@ -3,9 +3,9 @@ Check User Stories for more ideas on classes to add
 # Users (Abstract Class)
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-| Keeps personal information about the user                 |                     |
-| Keeps a list of events the user is on the waiting list for (if any)                 |                     |
-| Keeps a list of events the user is organizing (if any)                 |                     |
+| Keeps personal information about the user                 | UsersDB                    |
+| Keeps a list of events the user is on the waiting list for (if any)                 | Entrant                    |
+| Keeps a list of events the user is organizing (if any)                 | Organizer                    |
 |                  |                     |
 
 ## UsersDB
@@ -63,7 +63,7 @@ Check User Stories for more ideas on classes to add
 |------------------|---------------------|
 | Shows the list of available events.                 |                     |
 | Displays entrant profile details and registered events.                 |                     |
-| View event details and join waitining list.                 |                     |
+| View event details and join waiting list.                 |                     |
 
 
 ## EntrantController
@@ -80,7 +80,7 @@ Check User Stories for more ideas on classes to add
 |------------------|---------------------|
 | View available events and register interest.                 | Event                    |
 | Join the waiting list for an event.                  | Notification system                    |
-| Receive notifications for successful selection or rejecttion.                  | Lottery System                    |
+| Receive notifications for successful selection or rejection.                  | Lottery System                    |
 | View personal profile and events signed up for.                 | QR code                    |
 
 # Administrator
@@ -118,9 +118,11 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  |                     |
-|                  |                     |
-|                  |                     |
+| Displays event details and information                 | EventDB                    |
+| Displays the size of the waitlist                 | EventController                    |
+| Displays the remaining time left on the lottery                 | Event                    |
+| Displays a button to allow the user to join the waitlist                 |                     |
+| Displays a button to allow the user to leave the waitlist                 |                     |
 
 
 ## EventController
