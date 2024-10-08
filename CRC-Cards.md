@@ -28,16 +28,41 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-| Organizer creates new events sets details, uploads images and generates QR codes. (CreateEventActivity)                 |                     |
-| View and manage the waiting list and select participants by the lottery (EventMonitoringActivity).                  |                     |
-| Manage confirmed participants, and handle cancellations (AttendeeManagementActivity).                 |                     |
+| Displays options for organizers to create or update events                  | ManageEventActivity                    |
+| Organizer creates new events sets details, uploads images and generates QR codes.        | EventMonitoringActivity                    |
+| View and manage the waiting list and select participants by the lottery                  | AttendeeManagementActivity                    |
+| Manage confirmed participants, and handle cancellations                 |                     |
+
+## ManageEventActivity
+
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Displays options for the organizer to create or update an event                 | OrganizerActivity                    |
+| Takes input from the organizer to set the event title                  | OrganizerController                    |
+| Takes input from the organizer to set the event description                  |                     |
+| Takes input from the organizer to set the event date                 |                     |
+| Takes input from the organizer to set the event poster                 |                     |
+| Takes input from the organizer to optionally set the limit of entrants                 |                     |
+| Takes input from the organizer to optionally set the price of entry                 |                     |
+| Takes input from the organizer to optionally receive notifications when entrants sign up                 |                     |
+
+## EventMonitoringActivity
+
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Displays the users on the waiting list                | OrganizerActivity                    |
+| Displays users that cancelled while waiting                | OrganizerController                    |
+| Displays a final list of entrants when the waiting time ends                |                     |
+| Displays each user's locations when signing up for the event (???)                |                     |
+|                 |                     |
+
 
 
 ## OrganizerController
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|Handles event creation, lottery drawing, QR code generation, and attendee management.                  |                     |
+| Handles event creation, lottery drawing, QR code generation, and attendee management.                  | OrganizerActivity                    |
 |                  |                     |
 |                  |                     |
 
