@@ -6,4 +6,4 @@ Resources TA shared to get started
 * [Invision](https://www.invisionapp.com/)
 
 ## Group Figma
-* [Link](figma.com/design/GFP1CTgteNt32u2YhruRUd/frolic?node-id=0-1)
+* [Link](https://figma.com/design/GFP1CTgteNt32u2YhruRUd/frolic?node-id=0-1)
