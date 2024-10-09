@@ -133,7 +133,7 @@ Check User Stories for more ideas on classes to add
 |------------------|---------------------|
 | Controls system infrastructure ensuring there are no issues                 | Organizer                    |
 | Manage Firebase integration and data storage.                 | Entrant                    |
-| Assign roles and privileges for other actors (Entrant, Organizer).                 | Database (firebase)                    |
+| Assign roles and privileges for other actors (Entrant, Organizer).                 | AdministratorDB                   |
 | View system usage metrics.                 |                     |
 |                  |                     |
 
