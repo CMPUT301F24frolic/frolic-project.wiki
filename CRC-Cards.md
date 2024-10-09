@@ -21,7 +21,7 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-| Connects to Firebase Firestore database                 | UsersDB                    |
+| Connects to Firebase Firestore database.                 | UsersDB                    |
 
 # Organizer
 
@@ -200,7 +200,15 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
+| Handles the storage and organization of QR codes for events.                 | QRCodeDBConnector                     |
 |                  |                     |
+|                  |                     |
+
+## QRCodeDBConnector
+
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Connects to the Firebase Firestore database.                 | QRCodeDB                     |
 |                  |                     |
 |                  |                     |
 
