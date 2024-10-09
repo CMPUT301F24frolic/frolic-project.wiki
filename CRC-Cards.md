@@ -1,11 +1,12 @@
 Check User Stories for more ideas on classes to add
 
-# Users (Abstract Class)
+# Users
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-|                  | UsersDB                    |
-|                  |                     |
-|                  |                     |
+| Handles user information                 | UsersDB                    |
+| Stores the user's name                 |                     |
+| Stores the user's email                 |                     |
+| Optionally stores the user's phone number                 |                     |
 
 ## UsersDB
 
