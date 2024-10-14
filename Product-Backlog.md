@@ -1,24 +1,40 @@
 # Product Backlog
 
+## Legend
+
+### Story Points:
+- **1**: Very simple task, minimal effort required.
+- **2**: Simple task, small amount of effort.
+- **3**: Moderate complexity, requires some effort and time to implement.
+- **4**: Complex task, requires significant effort and time to complete.
+- **5**: Very complex task, requires a large amount of effort, time, and planning.
+
+### Risk Levels:
+Risk level refers to the impact on the app if a particular feature or user story is not implemented. The higher the risk, the more critical the feature is to the app's core functionality and the higher its implementation priority. Each story is assigned a rating (High, Medium, Low):
+
+- **Low**: The feature is not essential to the app’s core functionality. If not implemented, it poses minimal risk to the overall project.
+- **Medium**: The feature is important but not critical to the app’s core functionality. Failure to implement may affect some aspects of the app but will not prevent it from serving its main purpose.
+- **High**: The feature is crucial to the app’s core purpose. If not implemented, the app will fail to serve its intended function, posing a high risk to the project. These features should be prioritized.
+
 ## Entrant User Stories
 | User Story ID | User Story Description | Story Points | Risk Level | Release by Midpoint (Yes/No) |
 |---------------|------------------------|--------------|------------|-----------------------------|
-| US 01.01.01   | As an entrant, I want to join the waiting list for a specific event |  2            |   low         |      Yes                       |
-| US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event |   3           |   low         |      Yes                       |
-| US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app |    2          | low           |   Yes                          |
-| US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile |   2           |      low      | Yes                            | 
-| US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience |   5           |   medium         |    No                         |
+| US 01.01.01   | As an entrant, I want to join the waiting list for a specific event |  2            |   high         |      Yes                       |
+| US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event |   2           |   medium         |      Yes                       |
+| US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app |    1          | medium           |   Yes                          |
+| US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile |   1           |      low      | Yes                            | 
+| US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience |   4          |   low         |    No                         |
 | US 01.03.02   | As an entrant I want remove profile picture if need be |    2          |   low         |         No                    |
-| US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet. |  3            |   medium         |        No                     |
-| US 01.04.01   | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery) |    5          |    medium        |       No                      |
+| US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet. |  2            |   medium         |        No                     |
+| US 01.04.01   | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery) |    5         |    medium        |       No                      |
 | US 01.04.02   | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery) |    5          |   medium         | No                            |
-| US 01.04.03   | As an entrant I want to opt out of receiving notifications from organizers and admin |     2         |    low        |    No                         |
-| US 01.05.01   | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up |  3            |    low        |        Yes                     |
-| US 01.05.02   | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event |   2           | low           |              Yes               |
-| US 01.05.03   | As an entrant I want to be able to decline an invitation when chosen to participate in an event |    2          |   low         |   Yes                          |
-| US 01.06.01   | As an entrant I want to view event details within the app by scanning the promotional QR code |   8           |      high      |  No                           |
-| US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code |    8          |     high       |     No                        |
-| US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password |     5         |   medium         |  Yes                        |
+| US 01.04.03   | As an entrant I want to opt out of receiving notifications from organizers and admin |     3         |    low        |    No                         |
+| US 01.05.01   | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up |  3            |    medium        |        Yes                     |
+| US 01.05.02   | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event |   3           | high           |              Yes               |
+| US 01.05.03   | As an entrant I want to be able to decline an invitation when chosen to participate in an event |    3         |   high         |   Yes                          |
+| US 01.06.01   | As an entrant I want to view event details within the app by scanning the promotional QR code |   5          |      high      |  No                           |
+| US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code |    5        |     high       |     No                        |
+| US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password |     3        |   medium         |  Yes                        |
 
 ## Organizer User Stories
 | User Story ID | User Story Description | Story Points | Risk Level | Release by Midpoint (Yes/No) |
@@ -48,8 +64,8 @@
 | US 03.01.01   | As an administrator, I want to be able to remove events |   3           |    low        |       Yes                      |
 | US 03.02.01   | As an administrator, I want to be able to remove profiles |     3         |      low      |         Yes                    |
 | US 03.03.01   | As an administrator, I want to be able to remove images |     3         |       low     |        No                     |
-| US 03.03.02   | As an administrator, I want to be able to remove hashed QR code data |      5        |     medium       |      No      |
-| US 03.04.01   | As an administrator, I want to be able to browse events |  2            |     low       |        Yes                     |
-| US 03.05.01   | As an administrator, I want to be able to browse profiles |     2         |     low       |         Yes                    |
-| US 03.06.01   | As an administrator, I want to be able to browse images |     2         |      low      |         No                    |
+| US 03.03.02   | As an administrator, I want to be able to remove hashed QR code data |      3        |     medium       |      No      |
+| US 03.04.01   | As an administrator, I want to be able to browse events |  3           |     low       |        Yes                     |
+| US 03.05.01   | As an administrator, I want to be able to browse profiles |     3         |     low       |         Yes                    |
+| US 03.06.01   | As an administrator, I want to be able to browse images |     3        |      low      |         No                    |
 | US 03.07.01   | As an administrator I want to remove facilities that violate app policy |     3         |      medium      |       No            |
