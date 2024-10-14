@@ -7,3 +7,7 @@ Resources TA shared to get started
 
 ## Group Figma
 * [Link](https://figma.com/design/GFP1CTgteNt32u2YhruRUd/frolic?node-id=0-1)
+
+## UI
+![UI Image](https://github.com/CMPUT301F24frolic/frolic-project/blob/main/images/UI.png)
+
