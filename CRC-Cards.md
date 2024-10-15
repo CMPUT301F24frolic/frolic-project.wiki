@@ -220,3 +220,19 @@ Check User Stories for more ideas on classes to add
 | Allow entrants to scan QR code to view event details and join the waiting lists.                 | Event                     |
 |                  |                      |
 
+# LotterySystem
+
+## LotterySystemController
+
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Handles the lottery selection process and interactions with waiting lists.                 |                     |
+|                  |                     |
+
+## LotterySystem
+
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Randomly select participants from the event waiting list.                  | Event                   |
+| Handle second-draws if an initial participant declines.                 | Entrant                    |
+| Update event participant list after selection.                 |                     |
