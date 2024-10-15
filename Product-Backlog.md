@@ -39,11 +39,11 @@ Risk level refers to the impact on the app if a particular feature or user story
 ## Organizer User Stories
 | User Story ID | User Story Description | Story Points | Risk Level | Release by Midpoint (Yes/No) |
 |---------------|------------------------|--------------|------------|-----------------------------|
-| US 02.01.01   | As an organizer, I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 8            | high       | Yes                         |
+| US 02.01.01   | As an organizer, I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app | 5            | high       | Yes                         |
 | US 02.01.02   | As an organizer I want to store hash data of the generated QR code in my database | 3            | low        | No                       |
 | US 02.01.03   | As an organizer, I want to create and manage my facility profile | 3           | medium       | No                    |
 | US 02.02.01   | As an organizer I want to view the list of entrants who joined my event waiting list | 3            | low        | Yes                            |
-| US 02.02.02   | As an organizer I want to see on a map where entrants joined my event waiting list from | 13           | high       | No                            |
+| US 02.02.02   | As an organizer I want to see on a map where entrants joined my event waiting list from | 4           | high       | No                            |
 | US 02.03.01   | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list | 3            | low        | Yes                         |
 | US 02.04.01   | As an organizer I want to upload an event poster to provide visual information to entrants | 5            | medium     | No                            |
 | US 02.04.02   | As an organizer I want to update an event poster to provide visual information to entrants | 3            | low        | No                          |
