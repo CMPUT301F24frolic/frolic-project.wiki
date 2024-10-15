@@ -155,8 +155,8 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-| Handles event creation, updates, waiting list management, and participant selection.                 |                     |
-|                  |                     |
+| Handles event creation, updates, waiting list management, and participant selection.                 | EventDB                    |
+|                  | Event                    |
 |                  |                     |
 
 
@@ -164,9 +164,10 @@ Check User Stories for more ideas on classes to add
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-| Store event details (name, location, capacity, registration period).                 |                     |
-|                  |                     |
-|                  |                     |
+| Creates the details for events (name, location, capacity, registration period).                 | EventActivity                    |
+| Updates the event information in the Firebase Firestore database.                 | EventController                    |
+| Reads the event information in the Firebase Firestore database.                 |                     |
+| Deletes events from the Firebase Firestore database.                 |                     |
 
 ## Event
 
