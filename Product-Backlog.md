@@ -23,11 +23,11 @@ Risk level refers to the impact on the app if a particular feature or user story
 | US 01.01.02   | As an entrant, I want to unjoin a waiting list for a specific event |   2           |   medium         |      Yes                       |
 | US 01.02.01   | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app |    1          | medium           |   Yes                          |
 | US 01.02.02   | As an entrant I want to update information such as name, email and contact information on my profile |   1           |      low      | Yes                            | 
-| US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience |   4          |   low         |    No                         |
+| US 01.03.01   | As an entrant I want to upload a profile picture for a more personalized experience |   3          |   low         |    No                         |
 | US 01.03.02   | As an entrant I want remove profile picture if need be |    2          |   low         |         No                    |
 | US 01.03.03   | As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet. |  2            |   medium         |        No                     |
-| US 01.04.01   | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery) |    5         |    medium        |       No                      |
-| US 01.04.02   | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery) |    5          |   medium         | No                            |
+| US 01.04.01   | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery) |    4         |    low        |       No                      |
+| US 01.04.02   | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery) |    3          |   low         | No                            |
 | US 01.04.03   | As an entrant I want to opt out of receiving notifications from organizers and admin |     3         |    low        |    No                         |
 | US 01.05.01   | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up |  3            |    medium        |        Yes                     |
 | US 01.05.02   | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event |   3           | high           |              Yes               |
@@ -43,12 +43,12 @@ Risk level refers to the impact on the app if a particular feature or user story
 | US 02.01.02   | As an organizer I want to store hash data of the generated QR code in my database | 3            | low        | No                       |
 | US 02.01.03   | As an organizer, I want to create and manage my facility profile | 3           | medium       | No                    |
 | US 02.02.01   | As an organizer I want to view the list of entrants who joined my event waiting list | 3            | low        | Yes                            |
-| US 02.02.02   | As an organizer I want to see on a map where entrants joined my event waiting list from | 4           | high       | No                            |
-| US 02.03.01   | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list | 3            | low        | Yes                         |
+| US 02.02.02   | As an organizer I want to see on a map where entrants joined my event waiting list from | 4           | medium       | No                            |
+| US 02.03.01   | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list | 2            | low        | Yes                         |
 | US 02.04.01   | As an organizer I want to upload an event poster to provide visual information to entrants | 5            | medium     | No                            |
 | US 02.04.02   | As an organizer I want to update an event poster to provide visual information to entrants | 3            | low        | No                          |
-| US 02.05.01   | As an organizer I want to send a notification to chosen entrants to sign up for events | 5             | medium           | No                            |
-| US 02.05.02   | As an organizer I want to set the system to sample a specified number of attendees to register for the event | 5            | medium     | No                          |
+| US 02.05.01   | As an organizer I want to send a notification to chosen entrants to sign up for events | 4             | medium           | No                            |
+| US 02.05.02   | As an organizer I want to set the system to sample a specified number of attendees to register for the event | 4            | medium     | No                          |
 | US 02.05.03   | As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation | 3            | low           | Yes                         |
 | US 02.06.01   | As an organizer I want to view a list of all chosen entrants who are invited to apply | 3            | low        | Yes                         |
 | US 02.06.02   | As an organizer I want to see a list of all the canceled entrants | 3            | low        | Yes                         |
