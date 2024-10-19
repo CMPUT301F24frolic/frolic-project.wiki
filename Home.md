@@ -14,3 +14,6 @@
 - [Product Backlog](Product-Backlog)
 - [User Interface Mockups](User-Interface-Mockups)
 - [CRC Cards](CRC-Cards)
+
+## Project Part 3:
+- [UML Diagram](UML)
