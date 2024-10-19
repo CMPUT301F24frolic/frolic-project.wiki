@@ -35,6 +35,8 @@ Risk level refers to the impact on the app if a particular feature or user story
 | US 01.06.01   | As an entrant I want to view event details within the app by scanning the promotional QR code |   5          |      high      |  No                           |
 | US 01.06.02   | As an entrant I want to be able to be sign up for an event by scanning the QR code |    5        |     high       |     No                        |
 | US 01.07.01   | As an entrant, I want to be identified by my device, so that I don't have to use a username and password |     3        |   medium         |  Yes                        |
+| US 01.08.01   | As an entrant, I want to be warned before joining a waiting list that requires geolocation |     3        |   low         |  No                        |
+
 
 ## Organizer User Stories
 | User Story ID | User Story Description | Story Points | Risk Level | Release by Midpoint (Yes/No) |
