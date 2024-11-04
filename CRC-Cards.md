@@ -11,6 +11,16 @@ Check User Stories for more ideas on classes to add
 |------------------|---------------------|
 | Allows entrants and organizers to switch roles to either be an organizer or an entrant.                 | EntrantDashboardActivity                     |
 |                 | OrganizerDashboardActivity                     |
+
+## NotifcationsActivity
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Allows entrants and organizers to view their notifications.                 | Entrant                    |
+|                  | Organizer                    |
+|                  | EntrantDashboardActivity                    |
+|                  | OrganizerDashobardActivity                     |
+|                  |                     |
+|                  |                     |
                     
 # Organizer
 
@@ -57,6 +67,12 @@ Check User Stories for more ideas on classes to add
 |                  |                     |
 
 
+## OrganizerDashboard
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Displays organizer buttons such as edit profile, view list of events, qr code, enrolled events, and gives organizer option to enter in their own facility ID .                | Organizer                     |
+|                  | RoleSelectionActivity                    |
+
 ## Organizer
 
 | Responsibilities | Collaborators       |
@@ -69,12 +85,6 @@ Check User Stories for more ideas on classes to add
 | Manage attendee list and handle cancellations.                 |                     |
 | Takes organizers name,phone number, email                 |                     |
 | Stores facility ID                |                     |
-
-## OrganizerDashboard
-| Responsibilities | Collaborators       |
-|------------------|---------------------|
-| Displays organizer buttons such as edit profile, view list of events, qr code, enrolled events, and gives organizer option to enter in their own facility ID .                | Organizer                     |
-|                  | RoleSelectionActivity                    |
 
 
 # Entrant
@@ -148,7 +158,14 @@ Check User Stories for more ideas on classes to add
 
 # Event
 
-## EventActivity
+## MyEventsActivity
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Entrants can view their enrolled events.                 | Event                    |
+|                  | Entrant                    |
+|                  | EntrantDashboardActivty                    |
+
+## EventListActivity
 
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
@@ -177,6 +194,14 @@ Check User Stories for more ideas on classes to add
 | Updates the event information in the Firebase Firestore database.                 | EventController                    |
 | Reads the event information in the Firebase Firestore database.                 |                     |
 | Deletes events from the Firebase Firestore database.                 |                     |
+
+## ListEventActivity
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+|                  |                     |
+|                  |                     |
+|                  |                     |
+
 
 ## Event
 
