@@ -12,7 +12,7 @@ Check User Stories for more ideas on classes to add
 | Allows entrants and organizers to switch roles to either be an organizer or an entrant.                 | EntrantDashboardActivity                     |
 |                 | OrganizerDashboardActivity                     |
 
-## NotifcationsActivity
+# NotifcationsActivity
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
 | Allows entrants and organizers to view their notifications.                 | Entrant                    |
