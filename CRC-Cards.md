@@ -1,28 +1,17 @@
 Check User Stories for more ideas on classes to add
 
-# Users
+# Identity
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-| Handles user information                 | UsersDB                    |
-| Stores the user's name                 |                     |
-| Stores the user's email                 |                     |
-| Optionally stores the user's phone number                 |                     |
+| Stores entrant/organizer information: name, email, role, phone number in firebase.                | Organizer                     |
+|                 | Entrant                    |
 
-## UsersDB
-
+# RoleSelectionActivity
 | Responsibilities | Collaborators       |
 |------------------|---------------------|
-| Create a new user with a name, email, and optional phone number                 | UsersDBConnector                    |
-| Update a user with new personal information when needed                 | Users                    |
-| Read the information of a user in the Firebase Firestore database                 |                     |
-| Delete a user in the Firebase Firestore database                 |                     |
-
-## UsersDBConnector
-
-| Responsibilities | Collaborators       |
-|------------------|---------------------|
-| Connects to Firebase Firestore database.                 | UsersDB                    |
-
+| Allows entrants and organizers to switch roles to either be an organizer or an entrant.                 | EntrantDashboardActivity                     |
+|                 | OrganizerDashboardActivity                     |
+                    
 # Organizer
 
 ## OrganizerActivity
@@ -78,7 +67,15 @@ Check User Stories for more ideas on classes to add
 | Monitor the waiting list.                 | QR code                    |
 | Draw lottery participants from waiting list.                 |                     |
 | Manage attendee list and handle cancellations.                 |                     |
-|                  |                     |
+| Takes organizers name,phone number, email                 |                     |
+| Stores facility ID                |                     |
+
+## OrganizerDashboard
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Displays organizer buttons such as edit profile, view list of events, qr code, enrolled events, and gives organizer option to enter in their own facility ID .                | Organizer                     |
+|                  | RoleSelectionActivity                    |
+
 
 # Entrant
 
@@ -98,6 +95,18 @@ Check User Stories for more ideas on classes to add
 | Manages interaction between entrant events and notifications.                 |                     |
 |                  |                     |
 |                  |                     |
+
+## EntrantDashboard
+| Responsibilities | Collaborators       |
+|------------------|---------------------|
+| Entrant dashboard allows entrants to view events.                 | MyEventsActivity                    |
+| Entrant dashboard allows entrants to view their enrolled events.                  | EventsListActivity                    |
+| Entrant dashboard allows entrants to edit their profile.                  | QRScanActivity                    |
+| Entrant dashboard allows entrants to view their notifcations.                 | RoleSelectionActivity                    |
+| Entrant dashboard allows entrants to event qrcode.                  | EntrantEditProfile                    |
+|                  | Entrant                    |
+|                  | Event                    |
+|                  | QRCodeGenerator                    |
 
 ## Entrant
 
