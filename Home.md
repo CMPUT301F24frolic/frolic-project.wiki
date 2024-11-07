@@ -18,4 +18,4 @@
 
 ## Project Part 3:
 - [UML Diagram](UML)
-- [Part 3 Minutes.pdf](https://github.com/user-attachments/files/17656107/frolic.2024.CMPUT.301.Part.3.Minutes.pdf)
+- [Part 3 Minutes](https://github.com/user-attachments/files/17656107/frolic.2024.CMPUT.301.Part.3.Minutes.pdf)
