@@ -14,7 +14,8 @@
 - [Product Backlog](Product-Backlog)
 - [User Interface Mockups](User-Interface-Mockups)
 - [CRC Cards](CRC-Cards)
-[Part 3 Minutes.pdf](https://github.com/user-attachments/files/17656107/frolic.2024.CMPUT.301.Part.3.Minutes.pdf)
+
 
 ## Project Part 3:
 - [UML Diagram](UML)
+- [Part 3 Minutes.pdf](https://github.com/user-attachments/files/17656107/frolic.2024.CMPUT.301.Part.3.Minutes.pdf)
