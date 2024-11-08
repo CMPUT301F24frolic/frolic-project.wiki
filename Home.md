@@ -20,6 +20,5 @@
 - [UML Diagram](UML)
 - [Product Backlog](Product-Backlog)
 - [User Interface Mockups](User-Interface-Mockups)
-- [CRC Cards](CRC-Cards)
 - [SPRINT Meetings](Sprint-Meetings) 
   - [Minutes downloadable pdf link](https://github.com/user-attachments/files/17656107/frolic.2024.CMPUT.301.Part.3.Minutes.pdf)
