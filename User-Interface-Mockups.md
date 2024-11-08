@@ -12,5 +12,5 @@ Resources TA shared to get started
 ![UI Image](https://github.com/CMPUT301F24frolic/frolic-project/raw/main/images/UI.png)
 
 ## Storyboard
-![UI Image](https://github.com/CMPUT301F24frolic/frolic-project/raw/main/images/storyboard.png)
+![Storyboard Image](https://github.com/CMPUT301F24frolic/frolic-project/raw/main/images/Storyboard.png)
 
