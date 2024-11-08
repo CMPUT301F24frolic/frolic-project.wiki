@@ -1,1 +1,1 @@
-[UML Diagram](https://drive.google.com/file/d/1d-YH8iFtHzJSV4jdcBxTq-z6gafz9F4d/view)
+![UML Diagram](https://github.com/CMPUT301F24frolic/frolic-project/blob/main/images/FrolicProjectPart3UML.png)
