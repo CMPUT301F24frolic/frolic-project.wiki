@@ -1,1 +1,1 @@
-![UML Diagram](https://github.com/CMPUT301F24frolic/frolic-project/blob/main/images/FrolicProjectPart3UML.png)
+![UML Diagram](https://github.com/CMPUT301F24frolic/frolic-project/blob/main/images/UML.svg)
