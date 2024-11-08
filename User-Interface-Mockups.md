@@ -9,7 +9,7 @@ Resources TA shared to get started
 * [Link](https://figma.com/design/GFP1CTgteNt32u2YhruRUd/frolic?node-id=0-1)
 
 ## UI
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/GFP1CTgteNt32u2YhruRUd/frolic?node-id=0-1&embed-host=share" allowfullscreen></iframe>
+![UI Image](https://github.com/CMPUT301F24frolic/frolic-project/raw/main/images/UI.png)
 
 ## Storyboard
 <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/GFP1CTgteNt32u2YhruRUd/frolic?node-id=1-2&embed-host=share" allowfullscreen></iframe>
