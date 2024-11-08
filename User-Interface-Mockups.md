@@ -12,5 +12,5 @@ Resources TA shared to get started
 ![image](https://github.com/user-attachments/assets/a54e27a6-286b-473a-8c4d-7f66decda045)
 
 ## Storyboard
-![Storyboard Image](https://github.com/CMPUT301F24frolic/frolic-project/raw/main/images/Storyboard.png)
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/GFP1CTgteNt32u2YhruRUd/frolic?node-id=1-2&embed-host=share" allowfullscreen></iframe>
 
