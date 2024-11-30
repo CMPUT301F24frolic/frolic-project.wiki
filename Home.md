@@ -22,3 +22,9 @@
 - [User Interface Mockups](User-Interface-Mockups)
 - [SPRINT Meetings](Sprint-Meetings) 
   - [Minutes downloadable pdf link](https://github.com/user-attachments/files/17656107/frolic.2024.CMPUT.301.Part.3.Minutes.pdf)
+
+
+## Project Part 4:
+
+- [SPRINT Meetings](Sprint-Meetings) 
+  - [Minutes downloadable pdf link](https://github.com/user-attachments/files/17966623/frolic.2024.CMPUT.301.Part.4.Minutes.pdf)
