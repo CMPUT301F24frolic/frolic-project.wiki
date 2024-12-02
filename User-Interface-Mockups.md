@@ -6,7 +6,7 @@ Resources TA shared to get started
 * [Invision](https://www.invisionapp.com/)
 
 ## Group Figma
-* [Link](<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/GFP1CTgteNt32u2YhruRUd/frolic?node-id=0-1&embed-host=share" allowfullscreen></iframe>)
+* [Link](https://www.figma.com/design/GFP1CTgteNt32u2YhruRUd/frolic?node-id=0-1&t=kkthErKQMuwema8e-1)
 
 ## UI
 ![frolic.zip](https://github.com/user-attachments/files/17984659/frolic.zip)
