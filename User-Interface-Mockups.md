@@ -9,10 +9,9 @@ Resources TA shared to get started
 * [Link](https://figma.com/design/GFP1CTgteNt32u2YhruRUd/frolic?node-id=0-1)
 
 ## UI
-![frolic](https://github.com/user-attachments/assets/a5db98df-962b-4a60-8c22-d44a7604880b)
-)
+![frolic](https://github.com/CMPUT301F24frolic/frolic-project/blob/5792edf435c225d59da0d907dc46d6588696e63e/images/UI.png)
 
 ## Storyboard
-![frolic (1)](https://github.com/user-attachments/assets/baba5b53-2c6f-4e14-ba5d-86b8684c923d)
+![frolic (1)](https://github.com/CMPUT301F24frolic/frolic-project/blob/9d84afc83a4d12179c9c618ff95aeedf9f35569f/images/Storyboard.png)
 
 
