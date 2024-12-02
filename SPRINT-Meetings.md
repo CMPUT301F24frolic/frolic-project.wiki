@@ -1,5 +1,96 @@
 # CMPUT 301 Project Meeting - Minutes
 
+---
+
+## Saturday, Nov 30, 2024, 11:00 am, web meeting
+**Meeting Link:** Discord
+
+### Current Members:
+Calum Kwan, Jonah Hanzen, Elle Mitchener, Smrit Hari, Smriti Mohapatra, Alex Ho, Sandhya Adhikari
+
+### Attendees:
+**Meeting Chair:** Not specified
+
+### Open Meeting:
+- Check-in
+
+### Admin:
+- Review tasks list
+- Plan sprint
+
+### Done:
+- **Calum:** Entrant upload profile
+- **Varsha:** Entrant event viewing
+- **Sandhya:** UML, direct dashboard, admin permissions resetting
+- **Jonah:** Create event poster, update event poster, QR code image download
+- **Smriti:** Test cases
+- **Alex:** Notifications
+- **Elle:** Profile pictures
+
+### Todo:
+- **Jonah:** Show event poster in event details for entrant view
+- **Sandhya/Alex:** Organizer cancel entrant
+- **Smriti:** Test cases, asking TA about Firebase bug in tests
+- **Varsha:** UML, Figma, test cases
+- **Alex:** Test cases
+- **Elle:** Admin profile pictures, admin remove poster
+- **Calum:** Admin help, upload minutes to GitHub
+
+### Additional Todos:
+- Coordinate UML
+- Figma/Storyboard
+
+### Presentation Plan:
+- **Calum:** Admin screens
+- **Alex:** Lottery system and notifications
+- **Jonah:** Event creation, update event poster, map view, QR code download
+- **Varsha:** Entrant profile signup, screen switch
+- **Elle:** Entrant dashboard, upload profile image settings
+- **Sandhya:** Not specified
+- **Smriti:** QR code scan and event details
+
+---
+
+## Saturday, Nov 23, 2024, 11:00 am, web meeting
+**Meeting Link:** Discord
+
+### Current Members:
+Calum Kwan, Jonah Hanzen, Elle Mitchener, Smriti Hari, Smriti Mohapatra, Alex Ho
+
+### Attendees:
+**Meeting Chair:** Not specified
+
+### Open Meeting:
+- Check-in
+
+### Admin:
+- Review tasks list
+- Discuss Sandhya
+- Plan sprint
+
+### Done:
+- **Calum:** Admin menu, QR code, facility management
+- **Varsha:** Role switching spinner
+- **Jonah:** Geolocation - Google Maps API integration
+- **Smriti:** QR scanning and sign-up, back buttons, minor fixes
+- **Alex/Elle:** Busy with other classes
+
+### Todo:
+- **Jonah:** Create event poster, update event poster
+- **Varsha:** UML, Figma
+- **Alex:** Notifications
+- **Elle:** Upload/remove profile pictures, default profile
+- **Varsha/Calum:** Test case bugs
+- **Smriti:** Test cases, ask TA about Firebase bug in tests
+
+### Additional Todos:
+- Coordinate UML
+
+### Next Meeting:
+Month xx, 2024 (2nd Wednesday at 7 pm)
+
+---
+
 ## Saturday, Nov 2, 2024, 11:30 am, web meeting
 **Meeting Link:** over Discord
 
