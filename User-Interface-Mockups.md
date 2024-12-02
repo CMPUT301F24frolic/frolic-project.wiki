@@ -14,6 +14,8 @@ e237)
 
 
 ## Storyboard
-![frolic (1)](https://github.com/CMPUT301F24frolic/frolic-project/blob/9d84afc83a4d12179c9c618ff95aeedf9f35569f/images/Storyboard.png)
+![Component 1 (2)](https://github.com/user-attachments/assets/5b333c95-657b-47b5-8005-3e55762fc39c)
+
+
 
 
