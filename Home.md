@@ -9,6 +9,7 @@
 |  jhanzen     | jhanzen7      |
 |  hari2      |  SmritiUofA  |
 |  mohapat2   |   varshuiz   |
+| adhikar2 | Sandhya-ad |
 
 ## Project Part 2:
 - [Product Backlog](Product-Backlog)
